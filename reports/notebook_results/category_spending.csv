@@ -1,11 +1,11 @@
-Category_Name,Total_Expense,Transaction_Count,Average_Expense
-Food,316260.0,476,664.41
-Shopping,253223.0,265,955.56
-Education,128290.0,170,754.65
-Transport,125667.0,279,450.42
-Entertainment,125450.0,185,678.11
+﻿Category,Total_Expense,Transaction_Count,Average_Expense
+Food,316260.0,476,664.4117647058823
+Shopping,253223.0,265,955.5584905660378
+Education,128290.0,170,754.6470588235294
+Transport,125667.0,279,450.4193548387097
+Entertainment,125450.0,185,678.1081081081081
 Housing,108000.0,12,9000.0
-Utilities,96715.0,158,612.12
-Healthcare,80234.0,112,716.38
-Subscriptions,31910.0,117,272.74
+Utilities,96715.0,158,612.120253164557
+Healthcare,80234.0,112,716.375
+Subscriptions,31910.0,117,272.7350427350427
 Unknown Category,800.0,1,800.0
