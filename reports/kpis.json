@@ -1,0 +1,32 @@
+{
+    "generated_at": "2026-12-15T18:55:50",
+    "data_cleaning": {
+        "transactions_processed": 1800,
+        "budgets_processed": 107,
+        "categories_processed": 13,
+        "duplicate_rows_removed": 3,
+        "transaction_duplicates_removed": 1,
+        "budget_duplicates_removed": 1,
+        "category_duplicates_removed": 1,
+        "rejected_budget_rows": 1,
+        "invalid_transaction_dates": 0
+    },
+    "database_loading": {
+        "categories_loaded": 0,
+        "transactions_loaded": 0,
+        "budgets_loaded": 0,
+        "records_loaded": 0,
+        "foreign_key_errors": 0,
+        "transactions_with_null_date": 0,
+        "status": "Pending"
+    },
+    "financial_summary": {
+        "total_income": 540500.0,
+        "total_expenses": 1266549.0,
+        "net_savings": -726049.0,
+        "savings_rate_percent": -134.33,
+        "total_budget": 400200.0,
+        "budget_deviation": 866349.0,
+        "budget_utilization_percent": 316.48
+    }
+}
