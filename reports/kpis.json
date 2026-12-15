@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-15T18:55:50",
+    "generated_at": "2026-12-15T18:58:29",
     "data_cleaning": {
         "transactions_processed": 1800,
         "budgets_processed": 107,
@@ -12,13 +12,15 @@
         "invalid_transaction_dates": 0
     },
     "database_loading": {
-        "categories_loaded": 0,
-        "transactions_loaded": 0,
-        "budgets_loaded": 0,
-        "records_loaded": 0,
+        "categories_loaded": 13,
+        "transactions_loaded": 1800,
+        "budgets_loaded": 107,
+        "records_loaded": 1920,
         "foreign_key_errors": 0,
         "transactions_with_null_date": 0,
-        "status": "Pending"
+        "status": "Success",
+        "database_path": "C:\\Users\\pc\\OneDrive\\Desktop\\PersonalExpenseTracker_2500321530070_DivyanshiBhatia\\PersonalExpenseTracker_DivyanshiBhatia_2500321530070\\database\\expense_tracker.db",
+        "loaded_at": "2026-12-15T18:58:29"
     },
     "financial_summary": {
         "total_income": 540500.0,
