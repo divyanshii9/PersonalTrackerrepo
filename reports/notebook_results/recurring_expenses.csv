@@ -1,0 +1,31 @@
+Category_Name,Expense_Description,Months_Appeared,Transaction_Count,Total_Spent,Average_Transaction,Average_Per_Appearing_Month
+Food,groceries,12,141,146677.0,1040.26,12223.08
+Housing,monthly rent,12,12,108000.0,9000.0,9000.0
+Shopping,clothing,12,72,104983.0,1458.1,8748.58
+Shopping,accessories,12,76,74636.0,982.05,6219.67
+Transport,fuel,12,65,70203.0,1080.05,5850.25
+Food,eating out,12,111,69086.0,622.4,5757.17
+Education,online course,12,46,60224.0,1309.22,5018.67
+Food,food delivery,12,112,57951.0,517.42,4829.25
+Entertainment,outing,12,58,53613.0,924.36,4467.75
+Shopping,household items,12,59,44696.0,757.56,3724.67
+Food,cafe,12,112,42546.0,379.88,3545.5
+Entertainment,movie or event,12,61,42309.0,693.59,3525.75
+Utilities,internet bill,12,43,36762.0,854.93,3063.5
+Healthcare,health check-up,12,35,34785.0,993.86,2898.75
+Entertainment,games,12,66,29528.0,447.39,2460.67
+Shopping,personal care,12,58,28908.0,498.41,2409.0
+Education,course material,12,38,28418.0,747.84,2368.17
+Healthcare,doctor consultation,12,41,27892.0,680.29,2324.33
+Utilities,mobile recharge,12,43,16865.0,392.21,1405.42
+Education,stationery,12,54,16150.0,299.07,1345.83
+Subscriptions,streaming subscription,12,47,14924.0,317.53,1243.67
+Transport,auto rickshaw,12,75,12177.0,162.36,1014.75
+Utilities,water bill,12,40,11684.0,292.1,973.67
+Transport,metro or bus,12,72,9891.0,137.38,824.25
+Transport,cab ride,11,67,33396.0,498.45,3036.0
+Healthcare,medicine,11,36,17557.0,487.69,1596.09
+Subscriptions,learning app subscription,11,36,10457.0,290.47,950.64
+Subscriptions,cloud storage,11,34,6529.0,192.03,593.55
+Utilities,electricity bill,10,32,31404.0,981.38,3140.4
+Education,books,10,31,23089.0,744.81,2308.9
